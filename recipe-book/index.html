@@ -254,7 +254,7 @@ p.pd-q{margin:0 0 28px!important}
 .car-nav button:hover,.pt-b:hover,.pt-r:hover,.proto-hint button:hover,.badge.has-more:hover .badge-open,.pd-x:hover,.card:not(:has(.ox)):not(:has(.dg)):hover,.hx-row:hover,.next:hover,.ox-rules>div:hover,.ex:hover,.val:hover,.sd-row:hover,.hp-row:hover,.cx:hover,.ufb-cases li:hover,.tl-s:hover,.ufb-stats div:hover{border-color:#a8a79f!important;box-shadow:0 5px 0 0 #e4e3dd,0 5px 0 1px #a8a79f!important;transform:translateY(-2px)!important}
 .car-nav button:active,.pt-b:active,.pt-r:active,.proto-hint button:active,.badge-open:active,.pd-x:active,.card:not(:has(.ox)):not(:has(.dg)):active,.hx-row:active,.next:active,.ox-rules>div:active,.ex:active,.val:active,.sd-row:active,.hp-row:active,.cx:active,.ufb-cases li:active,.tl-s:active,.ufb-stats div:active{box-shadow:0 1px 0 0 #e4e3dd,0 1px 0 1px #a8a79f!important;transform:translateY(2px)!important;transition-duration:.05s!important}
 .xb-badges{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}@media(max-width:860px){.xb-badges{grid-template-columns:minmax(0,1fr)!important;max-width:420px}}</style><link rel="icon" href="../favicon.ico?v=4" sizes="any"><link rel="icon" type="image/png" href="../img/favicon.png?v=4"><link rel="apple-touch-icon" href="../img/favicon.png?v=4"><style id="jr-reveal">
-.jr-mb,.jr-mp{display:none}
+.jr-mb,.jr-mp,.jr-mo{display:none}
 @media (max-width:640px){.jr-mb{display:grid;place-items:center;flex:none;width:42px;height:42px;margin-left:auto;padding:0;cursor:pointer;background:#fff;border:1px solid #cfcec6;border-radius:8px;box-shadow:0 3px 0 0 #e4e3dd,0 3px 0 1px #c9c8c0;transition:transform .14s,box-shadow .14s;-webkit-tap-highlight-color:transparent}
 .jr-back~.jr-mb{margin-left:10px}
 .jr-mb:active{transform:translateY(2px);box-shadow:0 1px 0 0 #e4e3dd,0 1px 0 1px #c9c8c0}
@@ -267,7 +267,9 @@ p.pd-q{margin:0 0 28px!important}
 .jr-mp.open{opacity:1;translate:0 0;visibility:visible;transition:opacity .2s,translate .25s cubic-bezier(.22,1,.36,1)}
 .jr-mp a{display:flex;justify-content:space-between;align-items:center;padding:16px 2px;border-bottom:1px dashed #cfcec6;font:500 20px "IBM Plex Sans",system-ui,sans-serif;color:#151515;text-decoration:none}
 .jr-mp a:last-child{border-bottom:0}.jr-mp a:after{content:"→";color:#1d6b58;font-size:18px}
-.jr-mp a:active{color:#1d6b58}}
+.jr-mp a:active{color:#1d6b58}
+.jr-mo{display:block;position:fixed;inset:0;z-index:55;background:rgba(18,18,16,.45);opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s;-webkit-tap-highlight-color:transparent}
+.jr-mo.open{opacity:1;visibility:visible;transition:opacity .25s}}
 html,body{overflow-x:clip}
 @media (max-width:640px){.jr-back{margin-left:auto}}
 @media (max-width:900px){.badges{row-gap:40px!important;padding-top:24px!important}.badge-strap{display:none!important}}
@@ -461,8 +463,8 @@ document.addEventListener('click',function(e){
 });
 })();</script><script id="jr-menu-js">(function(){var h=document.querySelector('.jr-h'),hi=h&&h.querySelector('.jr-h-in'),nav=h&&h.querySelector('.jr-nav');if(!hi||!nav)return;
 var b=document.createElement('button');b.type='button';b.className='jr-mb';b.setAttribute('aria-label','Menu');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','jr-mp');b.innerHTML='<i></i>';hi.appendChild(b);
-var m=document.createElement('nav');m.id='jr-mp';m.className='jr-mp';m.setAttribute('aria-label','Menu');nav.querySelectorAll('a').forEach(function(a){m.appendChild(a.cloneNode(true));});h.appendChild(m);
-function set(o){b.setAttribute('aria-expanded',o);m.classList.toggle('open',o);}
+var m=document.createElement('nav');m.id='jr-mp';m.className='jr-mp';m.setAttribute('aria-label','Menu');nav.querySelectorAll('a').forEach(function(a){m.appendChild(a.cloneNode(true));});h.appendChild(m);var ov=document.createElement('div');ov.className='jr-mo';ov.setAttribute('aria-hidden','true');h.parentNode.insertBefore(ov,h.nextSibling);
+function set(o){b.setAttribute('aria-expanded',o);m.classList.toggle('open',o);ov.classList.toggle('open',o);}
 b.addEventListener('click',function(e){e.stopPropagation();set(b.getAttribute('aria-expanded')!=='true');});
 m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
 document.addEventListener('click',function(e){if(!h.contains(e.target))set(false);});
