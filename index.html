@@ -201,7 +201,7 @@ h1,h2,h3,p{margin:0}
 @media(max-width:900px){#work .w-card{padding:36px 28px 0}#work .w-txt{flex-direction:column;align-items:flex-start;gap:20px;padding-bottom:28px}}
 @media(max-width:640px){
   #work .wrap{gap:16px}
-  #work .w-card{position:relative;top:auto;padding:28px 20px 0;border-radius:20px}
+  #work .w-card{position:sticky;top:76px;padding:28px 20px 0;border-radius:20px}
   #work .w-txt{padding-bottom:24px}
   #work .w-card h3{font-size:30px}
   #work .w-card p{font-size:16px}
@@ -253,7 +253,6 @@ h1,h2,h3,p{margin:0}
 #work .w-card{top:96px;transform-origin:50% 0;transition:transform .45s cubic-bezier(.22,.8,.3,1),opacity .35s ease;will-change:transform}
 #work .w-img:not(.pres) .w-main{left:6%;top:18%;width:104%}
 #work .w-img:not(.pres) .w-main{left:7%!important;width:86%!important;top:20%!important;right:auto!important;transform:none!important}
-@media(max-width:640px){#work .w-card{top:auto;transform:none!important}}
 #work .w-img.pres{background:transparent}
 #work .w-img.pres .w-main{object-fit:contain;object-position:center;background:transparent}
 
@@ -331,6 +330,7 @@ h1,h2,h3,p{margin:0}
   .jr-f-b{flex-direction:column;padding:20px}
   .jr-f-b::before{left:20px;right:20px}
 }
+@media(max-width:640px){#work .w-txt{display:contents}#work .w-txt>div{order:-1;padding-bottom:24px}#work .w-arr{order:1;margin:20px 0 24px}#work .w-card.static{padding-bottom:0}}
 </style></head><body>
 <header class="jr-h"><div class="jr-h-in"><a class="jr-brand" href="./"><div><b>Jovan Redžić</b><span>Digital Product Designer</span></div></a><nav class="jr-nav" aria-label="Site"><a href="./#work">Work</a><a href="./#about">About</a><a href="./#contact">Contact</a></nav></div></header>
 <main>
@@ -405,7 +405,7 @@ b.addEventListener('click',function(){m._y=scrollY;});})();</script><script>
   var t=0;
   function upd(){
     t=0;
-    if(innerWidth<=640){cards.forEach(function(c){c.style.transform=''});return}
+    
     var tops=cards.map(function(c){return c.getBoundingClientRect().top});
     cards.forEach(function(c,i){
       var over=0;

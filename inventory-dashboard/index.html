@@ -680,4 +680,40 @@ b.addEventListener('click',function(){m._y=scrollY;});})();</script><style>
   b.addEventListener('click',function(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 })();
 </script>
+<style id="jr-words-css">
+@media (prefers-reduced-motion:no-preference){
+  .hero h1.hl{opacity:1!important;translate:none!important;animation:none!important}
+  .hero h1 .rw{display:inline-block;opacity:0;transform:translateY(.55em);filter:blur(6px);animation:rwIn .8s cubic-bezier(.22,.8,.3,1) forwards;animation-delay:calc(.1s + var(--k)*55ms)}
+  @keyframes rwIn{to{opacity:1;transform:none;filter:none}}
+  .rvw .rw2{display:inline-block;opacity:0;transform:translateY(.55em);filter:blur(6px);transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1),filter .8s cubic-bezier(.22,.8,.3,1);transition-delay:calc(var(--b,0s) + var(--k)*var(--s,22ms))}
+  .rvw.in .rw2{opacity:1;transform:none;filter:none}
+}
+</style>
+<script id="jr-words-js">
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+  function wrap(n,cls,st){
+    [].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){
+        var f=document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(function(p){
+          if(!p)return;
+          if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(' '));return}
+          var s=document.createElement('jw');s.className=cls;s.style.setProperty('--k',Math.min(st.k++,40));s.textContent=p;f.appendChild(s);
+        });
+        n.replaceChild(f,c);
+      }else if(c.nodeType===1){wrap(c,cls,st)}
+    });
+  }
+  var h=document.querySelector('.hero h1');
+  if(h)wrap(h,'rw',{k:0});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+  [].slice.call(document.querySelectorAll('.shead h2,.shead p')).forEach(function(el,i){
+    el.classList.add('rvw');el.style.setProperty('--s',(el.tagName==='H2'?40:16)+'ms');el.style.setProperty('--b',(el.tagName==='H2'?0:.2)+'s');
+    wrap(el,'rw2',{k:0});io.observe(el);
+  });
+})();
+</script>
 </body></html>
