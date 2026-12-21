@@ -1599,7 +1599,7 @@ html body .sd-head span{font-size:15px!important;font-weight:600!important;color
 .jr-f-b{max-width:1312px;margin:0 auto;padding:22px 32px 30px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#6a655b;border-top:1px solid #e8e2d5}
 .jr-f-b nav{display:flex;gap:20px}.jr-f-b a{color:#6a655b;text-decoration:none}.jr-f-b a:hover{color:#141414}
 @media(max-width:640px){.jr-h-in{padding:14px 20px}.jr-nav{display:none}.jr-brand span{display:none}.jr-next,.jr-f-b{padding-left:20px;padding-right:20px}}
-</style><link rel="icon" href="../favicon.ico?v=6" sizes="any"><link rel="icon" type="image/png" href="../img/favicon.png?v=6"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=6"><style id="jr-reveal">
+</style><link rel="icon" href="../favicon.ico?v=5" sizes="any"><link rel="icon" type="image/png" href="../img/favicon.png?v=5"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=5"><style id="jr-reveal">
 .jr-mb,.jr-mp,.jr-mo{display:none}
 @media (max-width:640px){.jr-mb{display:grid;place-items:center;flex:none;width:42px;height:42px;margin-left:auto;padding:0;cursor:pointer;background:#fff;border:1px solid #e2dccf;border-radius:8px;box-shadow:none;transition:transform .14s,box-shadow .14s;-webkit-tap-highlight-color:transparent}
 .jr-back~.jr-mb{margin-left:10px}
@@ -1812,7 +1812,7 @@ button.zoom:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid
 .hp{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
 .hp-row{background:var(--n-surface)!important;border:1px solid var(--n-line)!important;border-radius:16px!important}
 
-</style></head>
+</style><style>.pd{border-top-left-radius:0!important;border-bottom-left-radius:0!important}</style></head>
 <body><div id="jr-pl" aria-hidden="true"><div class="pl-in"><img src="../img/logo.png" alt=""><div class="pl-bar"><i></i></div></div></div><header class="jr-h"><div class="jr-h-in"><a class="jr-brand" href="../"><img src="../img/logo.png" alt=""><div><b>Jovan Redžić</b><span>Digital Product Designer</span></div></a><nav class="jr-nav" aria-label="Site"><a href="../#work">Work</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav><a class="jr-back" href="../#work">← All work</a></div></header>
 
 <nav class="toc" aria-label="On this page"><div class="toc-k">On this page</div><a href="#context">Context</a><a href="#research">Research</a><a href="#flows">User flows</a><a href="#wireframes">Wireframes</a><a href="#iterations">Iterations</a><a href="#outcome">Outcome</a><a href="#learnings">Learnings</a></nav>
@@ -2970,5 +2970,38 @@ m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
 document.addEventListener('click',function(e){if(!h.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
 addEventListener('scroll',function(){if(b.getAttribute('aria-expanded')==='true'&&Math.abs(scrollY-(m._y||0))>120)set(false);},{passive:true});
-b.addEventListener('click',function(){m._y=scrollY;});})();</script></body>
+b.addEventListener('click',function(){m._y=scrollY;});})();</script><style>
+.jr-top{position:fixed;right:24px;bottom:24px;z-index:80;width:48px;height:48px;border:0;border-radius:12px;background:#141414;color:#ffc164;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease,visibility .3s,background .2s}
+.jr-top.on{opacity:1;visibility:visible;transform:none}
+.jr-top:hover{background:#ffc164;color:#141414}
+.jr-top:focus-visible{outline:2px solid #ffc164;outline-offset:3px}
+.jr-top svg{width:20px;height:20px}
+.jr-top{width:56px;height:56px;border-radius:50%;transition:opacity .3s ease,transform .3s ease,visibility .3s,background .25s,color .25s,box-shadow .25s}
+.jr-top>svg:not(.rg){display:none}
+.jr-top .rg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
+.jr-top .rg circle{fill:none;stroke-width:2.5}
+.jr-top .rg .tr{stroke:currentColor;opacity:.22}
+.jr-top .rg .pg{stroke:currentColor;stroke-linecap:round;stroke-dasharray:163.4;stroke-dashoffset:163.4;transition:stroke-dashoffset .12s linear}
+.jr-top .ar{position:relative;display:block;width:20px;height:20px;overflow:hidden}
+.jr-top .ar>span{position:absolute;left:0;top:0;width:20px;height:40px;transition:transform .4s cubic-bezier(.22,.8,.3,1)}
+.jr-top .ar svg{display:block;width:20px;height:20px}
+.jr-top:hover .ar>span{transform:translateY(-20px)}
+.jr-top:hover{box-shadow:0 10px 30px -8px rgba(20,20,20,.45)}
+@media(max-width:640px){.jr-top{width:48px;height:48px}}
+@media(max-width:640px){.jr-top{right:16px;bottom:16px;width:44px;height:44px}}
+</style>
+<script>
+(function(){
+  var b=document.createElement('button');b.type='button';b.className='jr-top';b.setAttribute('aria-label','Back to top');
+  b.innerHTML='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5"/></svg>';
+  var ar='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5"/></svg>';
+  b.insertAdjacentHTML('beforeend','<svg class="rg" viewBox="0 0 56 56" aria-hidden="true"><circle class="tr" cx="28" cy="28" r="26"/><circle class="pg" cx="28" cy="28" r="26"/></svg><span class="ar"><span>'+ar+ar+'</span></span>');
+  var pg=b.querySelector('.pg');
+  document.body.appendChild(b);
+  var t=0;function u(){t=0;var y=window.scrollY||document.documentElement.scrollTop,h=document.documentElement.scrollHeight-innerHeight;b.classList.toggle('on',y>700);if(pg)pg.style.strokeDashoffset=(163.4*(1-(h>0?Math.min(1,y/h):0))).toFixed(1)}
+  addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(u)},{passive:true});u();
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+})();
+</script>
+</body>
 </html>

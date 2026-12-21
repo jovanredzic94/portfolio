@@ -253,7 +253,7 @@ p.pd-q{margin:0 0 28px!important}
 .car-nav button,.pt-b,.pt-r,.proto-hint button,.badge-open,.pd-x,.card:not(:has(.ox)):not(:has(.dg)),.hx-row,.next,.ox-rules>div,.ex,.val,.sd-row,.hp-row,.cx,.ufb-cases li,.tl-s,.ufb-stats div{border:1px solid #e2dccf!important;box-shadow:none!important;transform:translateY(0)!important;transition:transform .14s cubic-bezier(.3,.7,.4,1),box-shadow .14s cubic-bezier(.3,.7,.4,1),border-color .14s!important}
 .car-nav button:hover,.pt-b:hover,.pt-r:hover,.proto-hint button:hover,.badge.has-more:hover .badge-open,.pd-x:hover,.card:not(:has(.ox)):not(:has(.dg)):hover,.hx-row:hover,.next:hover,.ox-rules>div:hover,.ex:hover,.val:hover,.sd-row:hover,.hp-row:hover,.cx:hover,.ufb-cases li:hover,.tl-s:hover,.ufb-stats div:hover{border-color:#b9b2a2!important;box-shadow:none!important;transform:translateY(-2px)!important}
 .car-nav button:active,.pt-b:active,.pt-r:active,.proto-hint button:active,.badge-open:active,.pd-x:active,.card:not(:has(.ox)):not(:has(.dg)):active,.hx-row:active,.next:active,.ox-rules>div:active,.ex:active,.val:active,.sd-row:active,.hp-row:active,.cx:active,.ufb-cases li:active,.tl-s:active,.ufb-stats div:active{box-shadow:none!important;transform:translateY(2px)!important;transition-duration:.05s!important}
-.xb-badges{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}@media(max-width:860px){.xb-badges{grid-template-columns:minmax(0,1fr)!important;max-width:420px}}</style><link rel="icon" href="../favicon.ico?v=6" sizes="any"><link rel="icon" type="image/png" href="../img/favicon.png?v=6"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=6"><style id="jr-reveal">
+.xb-badges{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}@media(max-width:860px){.xb-badges{grid-template-columns:minmax(0,1fr)!important;max-width:420px}}</style><link rel="icon" href="../favicon.ico?v=5" sizes="any"><link rel="icon" type="image/png" href="../img/favicon.png?v=5"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=5"><style id="jr-reveal">
 .jr-mb,.jr-mp,.jr-mo{display:none}
 @media (max-width:640px){.jr-mb{display:grid;place-items:center;flex:none;width:42px;height:42px;margin-left:auto;padding:0;cursor:pointer;background:#fff;border:1px solid #e2dccf;border-radius:8px;box-shadow:none;transition:transform .14s,box-shadow .14s;-webkit-tap-highlight-color:transparent}
 .jr-back~.jr-mb{margin-left:10px}
@@ -472,7 +472,7 @@ button.zoom:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid
 .sol{background:transparent!important;border:0!important;border-top:1px dashed var(--n-line)!important;border-radius:0!important}
 .sol:first-child{border-top:0!important}
 
-</style></head><body><div id="jr-pl" aria-hidden="true"><div class="pl-in"><img src="../img/logo.png" alt=""><div class="pl-bar"><i></i></div></div></div><header class="jr-h"><div class="jr-h-in"><a class="jr-brand" href="../"><img src="../img/logo.png" alt=""><div><b>Jovan Redžić</b><span>Digital Product Designer</span></div></a><nav class="jr-nav" aria-label="Site"><a href="../#work">Work</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav><a class="jr-back" href="../#work">← All work</a></div></header>
+</style><style>.pd{border-top-left-radius:0!important;border-bottom-left-radius:0!important}</style></head><body><div id="jr-pl" aria-hidden="true"><div class="pl-in"><img src="../img/logo.png" alt=""><div class="pl-bar"><i></i></div></div></div><header class="jr-h"><div class="jr-h-in"><a class="jr-brand" href="../"><img src="../img/logo.png" alt=""><div><b>Jovan Redžić</b><span>Digital Product Designer</span></div></a><nav class="jr-nav" aria-label="Site"><a href="../#work">Work</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav><a class="jr-back" href="../#work">← All work</a></div></header>
 <nav class="toc" aria-label="On this page"><div class="toc-k">On this page</div><a href="#context">Context</a><a href="#why">Why redesign</a><a href="#problems">Problems</a><a href="#engineering">Engineering</a><a href="#process">Process</a><a href="#redesign">Redesign</a><a href="#variants">Variant Recipes</a></nav>
 <header class="hero"><div class="wrap"><div class="label">Case study · Product &amp; UX design</div><h1><span>Recipe Book:</span> untangling a dense costing tool, and designing Variant Recipes from scratch.</h1><p class="sub-h">Inside a live enterprise platform, without removing a single existing feature.</p>
 <div class="meta"><div><div class="label">Role</div>Product / UX Designer</div><div><div class="label">Product</div>SynergySuite, hospitality back-office</div><div><div class="label">Surface</div>Web application</div></div>
@@ -628,4 +628,31 @@ m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
 document.addEventListener('click',function(e){if(!h.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
 addEventListener('scroll',function(){if(b.getAttribute('aria-expanded')==='true'&&Math.abs(scrollY-(m._y||0))>120)set(false);},{passive:true});
-b.addEventListener('click',function(){m._y=scrollY;});})();</script></body></html>
+b.addEventListener('click',function(){m._y=scrollY;});})();</script><style>
+.jr-top{position:fixed;right:24px;bottom:24px;z-index:80;width:56px;height:56px;border:0;border-radius:50%;background:#141414;color:#ffc164;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease,visibility .3s,background .25s,color .25s,box-shadow .25s}
+.jr-top.on{opacity:1;visibility:visible;transform:none}
+.jr-top:hover{background:#ffc164;color:#141414;box-shadow:0 10px 30px -8px rgba(20,20,20,.45)}
+.jr-top:focus-visible{outline:2px solid #ffc164;outline-offset:3px}
+.jr-top .rg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
+.jr-top .rg circle{fill:none;stroke-width:2.5}
+.jr-top .rg .tr{stroke:currentColor;opacity:.22}
+.jr-top .rg .pg{stroke:currentColor;stroke-linecap:round;stroke-dasharray:163.4;stroke-dashoffset:163.4;transition:stroke-dashoffset .12s linear}
+.jr-top .ar{position:relative;display:block;width:20px;height:20px;overflow:hidden}
+.jr-top .ar>span{position:absolute;left:0;top:0;width:20px;height:40px;transition:transform .4s cubic-bezier(.22,.8,.3,1)}
+.jr-top .ar svg{display:block;width:20px;height:20px}
+.jr-top:hover .ar>span{transform:translateY(-20px)}
+@media(max-width:640px){.jr-top{right:16px;bottom:16px;width:48px;height:48px}}
+</style>
+<script>
+(function(){
+  var b=document.createElement('button');b.type='button';b.className='jr-top';b.setAttribute('aria-label','Back to top');
+  var ar='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5"/></svg>';
+  b.innerHTML='<svg class="rg" viewBox="0 0 56 56" aria-hidden="true"><circle class="tr" cx="28" cy="28" r="26"/><circle class="pg" cx="28" cy="28" r="26"/></svg><span class="ar"><span>'+ar+ar+'</span></span>';
+  var pg=b.querySelector('.pg');
+  document.body.appendChild(b);
+  var t=0;function u(){t=0;var y=window.scrollY||document.documentElement.scrollTop,h=document.documentElement.scrollHeight-innerHeight;b.classList.toggle('on',y>700);if(pg)pg.style.strokeDashoffset=(163.4*(1-(h>0?Math.min(1,y/h):0))).toFixed(1)}
+  addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(u)},{passive:true});u();
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+})();
+</script>
+</body></html>

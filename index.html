@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jovan Redžić – Digital Product Designer</title><link rel="icon" href="favicon.ico?v=6" sizes="any"><link rel="icon" type="image/png" href="img/favicon.png?v=6"><link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=6"><link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><style id="theme">@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2-variations");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jovan Redžić – Digital Product Designer</title><link rel="icon" href="favicon.ico?v=5" sizes="any"><link rel="icon" type="image/png" href="img/favicon.png?v=5"><link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=5"><link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><style id="theme">@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2-variations");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2) format("woff2-variations");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -335,6 +335,36 @@ h1,h2,h3,p{margin:0}
 <header class="jr-h"><div class="jr-h-in"><a class="jr-brand" href="./"><div><b>Jovan Redžić</b><span>Digital Product Designer</span></div></a><nav class="jr-nav" aria-label="Site"><a href="./#work">Work</a><a href="./#about">About</a><a href="./#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap"><h1><b>A Montenegro based Designer:</b> combining strategy and craft to guide user-focused digital products from idea, through launch, and beyond.</h1><div class="label">Selected work, 2021 – now</div></div></section>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .hero h1 .rw{display:inline-block;opacity:0;transform:translateY(.55em);filter:blur(6px);animation:rw .8s cubic-bezier(.22,.8,.3,1) forwards;animation-delay:calc(.1s + var(--k)*55ms)}
+  .hero h1 b{background-size:0% 100%;animation:rhl .8s cubic-bezier(.22,.8,.3,1) .7s forwards}
+  .hero .label{opacity:0;animation:rfade .8s ease 1.9s forwards}
+  @keyframes rw{to{opacity:1;transform:none;filter:none}}
+  @keyframes rhl{to{background-size:100% 100%}}
+  @keyframes rfade{to{opacity:1}}
+}
+</style>
+<script>
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var h=document.querySelector('.hero h1');if(!h)return;var k=0;
+  function wrap(n){
+    [].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){
+        var f=document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(function(p){
+          if(!p)return;
+          if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(' '));return}
+          var s=document.createElement('span');s.className='rw';s.style.setProperty('--k',k++);s.textContent=p;f.appendChild(s);
+        });
+        n.replaceChild(f,c);
+      }else if(c.nodeType===1){wrap(c)}
+    });
+  }
+  wrap(h);
+})();
+</script>
 <section id="work"><div class="wrap"><div class="tabs" role="tablist" aria-label="Project categories"><button type="button" role="tab" id="t-synergy" aria-controls="p-synergy" aria-selected="true" tabindex="0">SynergySuite<span>3</span></button><button type="button" role="tab" id="t-ecommerce" aria-controls="p-ecommerce" aria-selected="false" tabindex="-1">E-commerce<span>4</span></button><button type="button" role="tab" id="t-mobile" aria-controls="p-mobile" aria-selected="false" tabindex="-1">Mobile<span>1</span></button><button type="button" role="tab" id="t-saas" aria-controls="p-saas" aria-selected="false" tabindex="-1">SaaS<span>4</span></button></div>
 <div class="w-list" role="tabpanel" id="p-synergy" aria-labelledby="t-synergy"><a class="w-card" href="production-prediction/" aria-label="Production Prediction: Read case study"><div class="w-img"><div class="w-tags"><span>SynergySuite</span><span>Web app</span></div><img class="w-main m-pp" src="img/m2/pp.webp?v=13" alt="" loading="lazy"><img class="w-fl fl-pp" src="img/fl2/pp.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Production Prediction</span></h3><p>A forecasting engine built from scratch inside a live enterprise product.</p></div><span class="w-arr" aria-hidden="true">View case study <i>→</i></span></div></a><a class="w-card" href="recipe-book/" aria-label="Recipe Book & Variant Recipes Management: Read case study"><div class="w-img"><div class="w-tags"><span>SynergySuite</span><span>Web app</span></div><img class="w-main m-recipe" src="img/m2/recipe.webp?v=13" alt="" loading="lazy"><img class="w-fl fl-recipe" src="img/fl2/recipe.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Recipe Book & Variant Recipes Management</span></h3><p>Recipe costing and multi-location menu variants, reorganised inside a live enterprise product.</p></div><span class="w-arr" aria-hidden="true">View case study <i>→</i></span></div></a><a class="w-card" href="inventory-dashboard/" aria-label="Inventory Performance Dashboard: Read case study"><div class="w-img"><div class="w-tags"><span>SynergySuite</span><span>Web app</span><span>Data viz</span></div><img class="w-main m-ipd" src="img/m2/ipd.webp?v=13" alt="" loading="lazy"><img class="w-fl fl-ipd" src="img/fl2/ipd.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Inventory Performance Dashboard</span></h3><p>Turning 25+ inventory KPIs into four answers: cost, stock health, prep accuracy and waste.</p></div><span class="w-arr" aria-hidden="true">View case study <i>→</i></span></div></a></div><div class="w-list" role="tabpanel" id="p-ecommerce" aria-labelledby="t-ecommerce" hidden><a class="w-card" href="https://ashleyhomestore.me/" target="_blank" rel="noopener" aria-label="Ashley Home Store – E-commerce Website: Visit live site"><div class="w-img"><div class="w-tags"><span>E-commerce</span><span>Website</span><span>Live</span></div><img class="w-main m-ashley" src="img/m2/ashley.webp?v=13" alt="" loading="lazy"><img class="w-fl fl-ashley" src="img/fl2/ashley.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Ashley Home Store – E-commerce Website</span></h3><p>Web shop for a furniture and home decor retailer: catalog, filters, product pages, wishlist and a four-step checkout.</p></div><span class="w-arr" aria-hidden="true">Visit website <i>↗</i></span></div></a><a class="w-card" href="https://norma.me/" target="_blank" rel="noopener" aria-label="Norma – E-commerce Website: Visit live site"><div class="w-img"><div class="w-tags"><span>E-commerce</span><span>Website</span><span>Live</span></div><img class="w-main m-norma" src="img/m2/norma.webp?v=13" alt="" loading="lazy"><img class="w-fl fl-norma" src="img/fl2/norma.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Norma – E-commerce Website</span></h3><p>Online store for a building materials and tools retailer: category browsing, search, catalogues and checkout.</p></div><span class="w-arr" aria-hidden="true">Visit website <i>↗</i></span></div></a><div class="w-card static"><div class="w-img"><div class="w-tags"><span>E-commerce</span><span>Website</span></div><img class="w-main m-cilimara" src="img/m2/cilimara.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Ćilimara Podgorica – E-commerce Website</span></h3><p>A full online store built for a rugs and carpets (among other) retailer.</p></div><span class="w-status"><i></i>Implementation in progress</span></div></div><div class="w-card static"><div class="w-img"><div class="w-tags"><span>E-commerce</span><span>Website</span></div><img class="w-main m-citymoda" src="img/m2/citymoda.webp?v=1" alt="City Moda, Podgorica – E-commerce Website" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">City Moda, Podgorica – E-commerce Website</span></h3><p>Online storefront for a fashion retailer, from product browsing to checkout.</p></div><span class="w-status"><i></i>Implementation in progress</span></div></div></div><div class="w-list" role="tabpanel" id="p-mobile" aria-labelledby="t-mobile" hidden><a class="w-card" href="boat-helper/" aria-label="Boat Helper – Marketplace for boat repairs: Read case study"><div class="w-img pres"><div class="w-tags"><span>Mobile</span><span>iOS</span></div><img class="w-main" src="img/c-boat-v4.webp?v=5" alt="Boat Helper – Marketplace for boat repairs" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">Boat Helper – Marketplace for boat repairs</span></h3><p>A mobile app connecting boat owners with marine craftsmen, from the first repair request to the final review.</p></div><span class="w-arr" aria-hidden="true">View case study <i>→</i></span></div></a></div><div class="w-list" role="tabpanel" id="p-saas" aria-labelledby="t-saas" hidden><div class="w-card static"><div class="w-img"><div class="w-tags"><span>SaaS</span><span>Web app</span></div><img class="w-main m-vd" src="img/m2/vd2.webp?v=1" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">VD-Commerce – B2B wholesale ordering platform</span></h3><p>Product design for a B2B wholesale ordering platform: client-specific pricing, live stock, and order management.</p></div><span class="w-status"><i></i>Case study coming soon</span></div></div><div class="w-card static"><div class="w-img"><div class="w-tags"><span>SaaS</span><span>Web app</span></div><img class="w-main m-carlog" src="img/m2/carlog2.webp?v=1" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">CarLog – Car Repair Shop Management Software</span></h3><p>Product design for CarLog, a workflow management tool built for auto repair shops.</p></div><span class="w-status"><i></i>Case study coming soon</span></div></div><div class="w-card static"><div class="w-img"><div class="w-tags"><span>SaaS</span><span>Web app</span></div><img class="w-main m-eld" src="img/m2/eld.webp?v=13" alt="" loading="lazy"></div><div class="w-txt"><div><h3><span class="hl">ELD Monitoring App</span></h3><p>A compliance app for fleet managers: driver hours, logs, and real-time monitoring.</p></div><span class="w-status"><i></i>Case study coming soon</span></div></div></div></div></section>
 <section class="s" id="about"><div class="wrap about"><div><div class="label">About me</div><h2>Hi, I'm Jovan.</h2><a class="btn cv-btn" href="files/Jovan-Redzic-CV.pdf" target="_blank" rel="noopener">My CV / Resume <span aria-hidden="true">↗</span></a></div><div>
@@ -386,6 +416,94 @@ b.addEventListener('click',function(){m._y=scrollY;});})();</script><script>
   }
   addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(upd)},{passive:true});
   addEventListener('resize',upd);upd();
+})();
+</script>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1);transition-delay:var(--d,0s)}
+  .rv.in{opacity:1;transform:none}
+  .rvw .rw2{display:inline-block;opacity:0;transform:translateY(.55em);filter:blur(6px);transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1),filter .8s cubic-bezier(.22,.8,.3,1);transition-delay:calc(var(--b,0s) + var(--k)*var(--s,22ms))}
+  .rvw.in .rw2{opacity:1;transform:none;filter:none}
+  header,.jr-h{animation:rhd .8s ease .05s both}
+  @keyframes rhd{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+}
+</style>
+<script>
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+  function words(el,step,base){
+    var k=0;el.classList.add('rvw');el.style.setProperty('--s',step+'ms');el.style.setProperty('--b',base+'s');
+    (function wrap(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if(c.nodeType===3){
+          var f=document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function(p){
+            if(!p)return;
+            if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(' '));return}
+            var s=document.createElement('jw');s.className='rw2';s.style.setProperty('--k',Math.min(k++,40));s.textContent=p;f.appendChild(s);
+          });
+          n.replaceChild(f,c);
+        }else if(c.nodeType===1){wrap(c)}
+      });
+    })(el);
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');
+      [].slice.call(t.querySelectorAll('.rvw')).forEach(function(x){x.classList.add('in')});
+      io.unobserve(t);
+    });
+  },{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+  function fade(sel,gap){[].slice.call(document.querySelectorAll(sel)).forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',(i*gap).toFixed(2)+'s');io.observe(el)})}
+  function txt(sel,step,gap,obs){[].slice.call(document.querySelectorAll(sel)).forEach(function(el,i){words(el,step,i*gap);if(!obs)io.observe(el)})}
+  /* labels, buttons, footer: soft fade-up */
+  fade('#about .label,#about .cv-btn,section.s:not(#about):not(#funfact):not(#contact) .label,#funfact .ff-head,#contact .btns,.jr-f',0.1);
+  /* headings and text: word by word, same as the hero */
+  txt('#about h2,#contact h2',55,0);
+  txt('#about .about > div:last-child p',16,0.3);
+  txt('.wd h3',40,0);
+  txt('.wd p',16,0);
+  txt('#contact p',16,0);
+  /* fun fact: slides can be hidden, so the track triggers its text */
+  txt('#funfact .ff h3',40,0,true);txt('#funfact .ff p',16,0.2,true);
+  var tr=document.querySelector('#funfact .ff-track');if(tr)io.observe(tr);
+  /* what I do items stagger */
+  [].slice.call(document.querySelectorAll('.wd li')).forEach(function(li,i){
+    [].slice.call(li.querySelectorAll('.rvw')).forEach(function(x){var b=parseFloat(x.style.getPropertyValue('--b'))||0;x.style.setProperty('--b',(i*0.15+b)+'s')});
+  });
+})();
+</script>
+<style>
+.jr-top{position:fixed;right:24px;bottom:24px;z-index:80;width:48px;height:48px;border:0;border-radius:12px;background:#141414;color:#ffc164;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease,visibility .3s,background .2s}
+.jr-top.on{opacity:1;visibility:visible;transform:none}
+.jr-top:hover{background:#ffc164;color:#141414}
+.jr-top:focus-visible{outline:2px solid #ffc164;outline-offset:3px}
+.jr-top svg{width:20px;height:20px}
+.jr-top{width:56px;height:56px;border-radius:50%;transition:opacity .3s ease,transform .3s ease,visibility .3s,background .25s,color .25s,box-shadow .25s}
+.jr-top>svg:not(.rg){display:none}
+.jr-top .rg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
+.jr-top .rg circle{fill:none;stroke-width:2.5}
+.jr-top .rg .tr{stroke:currentColor;opacity:.22}
+.jr-top .rg .pg{stroke:currentColor;stroke-linecap:round;stroke-dasharray:163.4;stroke-dashoffset:163.4;transition:stroke-dashoffset .12s linear}
+.jr-top .ar{position:relative;display:block;width:20px;height:20px;overflow:hidden}
+.jr-top .ar>span{position:absolute;left:0;top:0;width:20px;height:40px;transition:transform .4s cubic-bezier(.22,.8,.3,1)}
+.jr-top .ar svg{display:block;width:20px;height:20px}
+.jr-top:hover .ar>span{transform:translateY(-20px)}
+.jr-top:hover{box-shadow:0 10px 30px -8px rgba(20,20,20,.45)}
+@media(max-width:640px){.jr-top{width:48px;height:48px}}
+@media(max-width:640px){.jr-top{right:16px;bottom:16px;width:44px;height:44px}}
+</style>
+<script>
+(function(){
+  var b=document.createElement('button');b.type='button';b.className='jr-top';b.setAttribute('aria-label','Back to top');
+  b.innerHTML='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5"/></svg>';
+  var ar='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5"/></svg>';
+  b.insertAdjacentHTML('beforeend','<svg class="rg" viewBox="0 0 56 56" aria-hidden="true"><circle class="tr" cx="28" cy="28" r="26"/><circle class="pg" cx="28" cy="28" r="26"/></svg><span class="ar"><span>'+ar+ar+'</span></span>');
+  var pg=b.querySelector('.pg');
+  document.body.appendChild(b);
+  var t=0;function u(){t=0;var y=window.scrollY||document.documentElement.scrollTop,h=document.documentElement.scrollHeight-innerHeight;b.classList.toggle('on',y>700);if(pg)pg.style.strokeDashoffset=(163.4*(1-(h>0?Math.min(1,y/h):0))).toFixed(1)}
+  addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(u)},{passive:true});u();
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 })();
 </script>
 </body></html>
